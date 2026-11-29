@@ -57,7 +57,7 @@ int main() { // создаю главную функцию
         } else if (v == 'n') {
             // hallo, lol
         } else {
-            printf("[!] Invalid operator. Breaking cycle...");
+            printf("[!] Invalid operator. Breaking cycle...\n\n");
             break;
         }
     }
