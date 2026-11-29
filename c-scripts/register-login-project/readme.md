@@ -20,8 +20,6 @@
 register.exe:
 
 ```C
-// register.exe
-
 #include <stdio.h>
 #include <string.h>
 
