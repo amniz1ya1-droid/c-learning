@@ -31,7 +31,7 @@ int main() {
     char user[30];
     char pass[30];
 
-    // создаём переменные user и pass и выделяем им 30 килобайт
+    // создаём переменные user и pass и выделяем им 30 байт
 
     printf("register panel");
 
